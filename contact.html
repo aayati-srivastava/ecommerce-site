@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MyShop - Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <header>
+    <nav class="navbar">
+      <div class="logo"><a href="index.html">MyShop</a></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="category.html">Categories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <form action="search.html" method="get" class="nav-search">
+        <input type="text" name="q" placeholder="Search products">
+        <button type="submit">Search</button>
+      </form>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Us</h1>
+
+    <section class="contact-grid">
+      <div class="contact-info">
+        <h3>Contact Info</h3>
+        <p>Email: support@myshop.com</p>
+        <p>Phone: +91 99999 99999</p>
+        <p>Address: Lonavla, Maharashtra, India</p>
+      </div>
+
+      <div class="contact-form">
+        <h3>Send us a message</h3>
+        <form id="contactForm">
+          <label>Name</label>
+          <input type="text" name="name" required>
+
+          <label>Email</label>
+          <input type="email" name="email" required>
+
+          <label>Message</label>
+          <textarea name="message" required></textarea>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 MyShop. All rights reserved.</p>
+  </footer>
+
+  <button id="scrollTopBtn">↑</button>
+  <script src="main.js"></script>
+</body>
+</html>

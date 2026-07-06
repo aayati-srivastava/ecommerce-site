@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MyShop - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header>
+    <nav class="navbar">
+      <div class="logo"><a href="index.html">MyShop</a></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="category.html">Categories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <form action="search.html" method="get" class="nav-search">
+        <input type="text" name="q" placeholder="Search products">
+        <button type="submit">Search</button>
+      </form>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Slider -->
+    <section class="slider">
+      <img src="images/banner1.png" alt="Summer sale banner">
+    </section>
+
+    <!-- Shop by Category -->
+    <h2 class="section-title">Shop by Category</h2>
+    <section class="shop-by-category">
+      <div class="category-grid">
+        <a href="category.html?cat=electronics" class="category-card">
+          <img src="images/cat-electronics.png" alt="Electronics">
+          <h3>Electronics</h3>
+        </a>
+        <a href="category.html?cat=fashion" class="category-card">
+          <img src="images/cat-fashion.png" alt="Fashion">
+          <h3>Fashion</h3>
+        </a>
+        <a href="category.html?cat=home" class="category-card">
+          <img src="images/cat-home.png" alt="Home and Household">
+          <h3>Home / Household</h3>
+        </a>
+      </div>
+    </section>
+
+    <!-- Latest Products -->
+    <h2 class="section-title">Latest Products</h2>
+    <section class="latest-products">
+      <div class="product-grid" id="latestProducts">
+        <!-- filled by JS -->
+      </div>
+    </section>
+
+    <!-- Features -->
+    <h2 class="section-title">Why Shop With Us</h2>
+    <section class="features">
+      <div class="feature-grid">
+        <div class="feature-item">
+          <h3>Free Shipping</h3>
+          <p>On all orders over ₹999.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Secure Payments</h3>
+          <p>Trusted and safe payment methods.</p>
+        </div>
+        <div class="feature-item">
+          <h3>24/7 Support</h3>
+          <p>Our team is always ready to help.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 MyShop. All rights reserved.</p>
+  </footer>
+
+  <button id="scrollTopBtn">↑</button>
+  <script src="main.js"></script>
+</body>
+</html>

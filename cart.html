@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MyShop - Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+  <header>
+    <nav class="navbar">
+      <div class="logo"><a href="index.html">MyShop</a></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="category.html">Categories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <form action="search.html" method="get" class="nav-search">
+        <input type="text" name="q" placeholder="Search products">
+        <button type="submit">Search</button>
+      </form>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Your Cart</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Image</th>
+          <th>Quantity</th>
+          <th>Price</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody id="cartTableBody">
+        <!-- filled by JS -->
+      </tbody>
+    </table>
+    <h2>Total Amount: <span id="cartTotal">₹0</span></h2>
+    <button id="goCheckout" class="btn">Proceed to Checkout</button>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 MyShop. All rights reserved.</p>
+  </footer>
+
+  <button id="scrollTopBtn">↑</button>
+  <script src="main.js"></script>
+</body>
+</html>
